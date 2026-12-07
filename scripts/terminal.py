@@ -23,7 +23,7 @@ SCRIPT = [
         [("f", "Into functional programming, distributed systems and things that are fun to use.")],
     ]),
     ("ls projects/", [
-        [("l", "glurve/"), ("f", "  "), ("l", "hurve/"), ("f", "  "), ("l", "crossword-solver/"), ("f", "  "), ("l", "multipaxos/")],
+        [("l", "musicleaguebot/"), ("f", "  "), ("l", "glurve/"), ("f", "  "), ("l", "hurve/"), ("f", "  "), ("l", "crossword-solver/")],
     ]),
     ("cat stack.txt", [
         [("p", "Haskell"), ("d", " · "), ("f", "Gleam"), ("d", " · "), ("f", "Erlang"), ("d", " · "),
@@ -124,7 +124,7 @@ def main():
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}" role="img" aria-labelledby="title desc">
 <title id="title">harry@london terminal</title>
-<desc id="desc">Harry Roscoe, Senior Haskell Engineer at Artificial Labs in London. Founding engineer at Unlikely AI. Projects: glurve, hurve, crossword-solver, multipaxos. Site: h22roscoe.github.io</desc>
+<desc id="desc">Harry Roscoe, Senior Haskell Engineer at Artificial Labs in London. Founding engineer at Unlikely AI. Projects: musicleaguebot, glurve, hurve, crossword-solver. Site: h22roscoe.github.io</desc>
 <style>
 text {{ font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: {FONT}px; white-space: pre; }}
 .f {{ fill: {COLOURS['f']}; }} .d {{ fill: {COLOURS['d']}; }} .p {{ fill: {COLOURS['p']}; }} .l {{ fill: {COLOURS['l']}; }}
