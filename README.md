@@ -22,7 +22,7 @@
 
 ### `$ ls ~/projects`
 
-- 🎵 [**musicleaguebot**](https://github.com/h22roscoe/musicleaguebot): Music League as a Slack app, in daily use in the music channel at work
+- 🎵 [**musicleaguebot**](https://github.com/h22roscoe/musicleaguebot): Music League as a Slack app, in active use in the music channel at work
 - 🎮 [**glurve**](https://github.com/h22roscoe/glurve): Curve Fever in Gleam
 - 🎮 [**hurve**](https://github.com/h22roscoe/hurve): the same game again, in Haskell
 - 🧠 [**crossword-solver**](https://github.com/h22roscoe/crossword-solver): cryptic crossword clue solver, my Masters project
