@@ -7,9 +7,9 @@
 <br />
 <br />
 
-[![site](https://img.shields.io/badge/h22roscoe.github.io-0d1117?style=for-the-badge&logo=gnubash&logoColor=7ee787)](https://h22roscoe.github.io)
-[![cv](https://img.shields.io/badge/cv-0d1117?style=for-the-badge&logo=googledocs&logoColor=79c0ff)](https://h22roscoe.github.io/cv)
-[![linkedin](https://img.shields.io/badge/linkedin-0d1117?style=for-the-badge&logo=linkedin&logoColor=79c0ff)](https://www.linkedin.com/in/harryroscoe/)
+<a href="https://h22roscoe.github.io"><img src="assets/btn-site.svg" alt="open h22roscoe.github.io" /></a>
+<a href="https://h22roscoe.github.io/cv"><img src="assets/btn-cv.svg" alt="open cv.pdf" /></a>
+<a href="https://www.linkedin.com/in/harryroscoe/"><img src="assets/btn-linkedin.svg" alt="open linkedin" /></a>
 
 </div>
 
@@ -22,12 +22,10 @@
 
 ### `$ ls ~/projects`
 
-| | |
-|---|---|
-| 🎮 [**glurve**](https://github.com/h22roscoe/glurve) | Curve Fever in Gleam |
-| 🎮 [**hurve**](https://github.com/h22roscoe/hurve) | The same game again, in Haskell |
-| 🧠 [**crossword-solver**](https://github.com/h22roscoe/crossword-solver) | Cryptic crossword clue solver, my Masters project |
-| 🗳️ [**multipaxos**](https://github.com/h22roscoe/multipaxos) | Multi-Paxos consensus in Erlang |
+- 🎮 [**glurve**](https://github.com/h22roscoe/glurve): Curve Fever in Gleam
+- 🎮 [**hurve**](https://github.com/h22roscoe/hurve): the same game again, in Haskell
+- 🧠 [**crossword-solver**](https://github.com/h22roscoe/crossword-solver): cryptic crossword clue solver, my Masters project
+- 🗳️ [**multipaxos**](https://github.com/h22roscoe/multipaxos): Multi-Paxos consensus in Erlang
 
 <div align="center">
 <br />

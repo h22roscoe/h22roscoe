@@ -145,5 +145,21 @@ text {{ font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "
     print(f"wrote {out} ({len(svg)} bytes, {height}px tall, {t:.1f}s animation)")
 
 
+def button(name, label, accent):
+    """A small terminal-style link button, e.g. assets/btn-site.svg."""
+    w = round(len(label) * 8.4 + 52)
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="34" viewBox="0 0 {w} 34" role="img" aria-label="{escape(label)}">
+<style>text {{ font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 14px; }}</style>
+<rect x="0.5" y="0.5" width="{w - 1}" height="33" rx="7" fill="{COLOURS['bg']}" stroke="{COLOURS['border']}"/>
+<text x="16" y="22" fill="{COLOURS['p']}">$</text>
+<text x="32" y="22" fill="{accent}">{escape(label)}</text>
+</svg>
+"""
+    Path(f"assets/btn-{name}.svg").write_text(svg, encoding="utf-8")
+
+
 if __name__ == "__main__":
     main()
+    button("site", "open h22roscoe.github.io", COLOURS["l"])
+    button("cv", "open cv.pdf", COLOURS["l"])
+    button("linkedin", "open linkedin", COLOURS["l"])
